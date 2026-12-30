@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architektura komputerów: nauka do egzaminu</title>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 5 5'%3E%3Cpath fill='%23e23b2e' d='M0 0h1v5H0z'/%3E%3Cpath fill='%23f5a300' d='M1 0h1v5H1z'/%3E%3Cpath fill='%23ffd91a' d='M2 0h1v5H2z'/%3E%3Cpath fill='%2385c441' d='M3 0h1v5H3z'/%3E%3Cpath fill='%2312a5e0' d='M4 0h1v5H4z'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#start">Architektura komputerów</a>
+  <nav aria-label="Główna">
+    <a href="#start">Dzisiaj</a>
+    <a href="#nauka">Ćwiczenia</a>
+    <a href="#egzamin">Egzamin</a>
+    <a href="#baza">Baza pytań</a>
+  </nav>
+  <button class="quiet" id="theme" type="button">Ciemny</button>
+</header>
+<main id="app" tabindex="-1"><noscript>Włącz JavaScript w przeglądarce, aby korzystać z tej strony.</noscript></main>
+<dialog id="zoom" aria-label="Powiększony rysunek"><form method="dialog"><button class="btn">Zamknij</button></form><img alt=""></dialog>
+<dialog id="ask"><p></p><form method="dialog" class="row"><button class="btn main" value="ok"></button><button class="btn" value="no">Wróć</button></form></dialog>
+<div id="live" class="sr" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="dzialy.js"></script>
+<script src="postep.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
